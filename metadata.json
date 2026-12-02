@@ -1,0 +1,6 @@
+{
+  "name": "آبمیوه",
+  "description": "آبمیوه طبیعی پرتقال — تجربه تعاملی و سه‌بعدی طراوت خالص بدون مواد افزودنی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
